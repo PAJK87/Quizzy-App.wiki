@@ -1,1 +1,2 @@
-# Quizzy Financial Education Application
+# Quizzy - Quiz Application
+This project was completed 
